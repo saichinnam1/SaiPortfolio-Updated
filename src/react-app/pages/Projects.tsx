@@ -19,6 +19,12 @@ import Hospital from "../assets/images/Hospital.webp";
 import SpotifyImage from "../assets/images/Spotify.png";
 import LibraryImage from "../assets/images/Library.png";
 import AyurevdhaImage from "../assets/images/Ayurevdha.png";
+import ChatbotMicroservices from "../assets/images/chatbot-microservices.png";
+import PerformanceOptimization from "../assets/images/performance-optimization.png";
+import RestApiSuite from "../assets/images/rest-api-suite.png";
+import SecurityImplementation from "../assets/images/security-implementation.png";
+import K8sDeployment from "../assets/images/k8s-deployment.png";
+import AsyncProcessing from "../assets/images/async-processing.png";
 
 const ProjectsPage = () => {
   const [selectedCategory, setSelectedCategory] = useState("all");
@@ -189,6 +195,172 @@ const ProjectsPage = () => {
       demo: "",
       code: "#",
     },
+
+    // -------------------- PROLOTO TECHNOLOGIES PROJECTS (10+ Months) --------------------
+    {
+      id: 9,
+      title: "AI Chatbot Backend – Microservices Architecture",
+      category: "backend",
+      description:
+        "Enterprise-grade microservices backend for AI chatbot with real-time processing, async queuing, and high concurrency.",
+      technologies: [
+        "Spring Boot",
+        "Docker",
+        "Kubernetes",
+        "RabbitMQ",
+        "MySQL",
+        "Redis",
+        "JWT Auth",
+      ],
+      features: [
+        "5000+ Concurrent Users",
+        "Real-time Processing",
+        "Message Queuing",
+        "Caching Layer",
+        "99.9% Uptime",
+        "Async Processing",
+      ],
+      status: "completed",
+      featured: true,
+      image: ChatbotMicroservices,
+      demo: "",
+      code: "#",
+    },
+
+    {
+      id: 10,
+      title: "Database Optimization & Performance Tuning",
+      category: "backend",
+      description:
+        "Optimized MySQL queries and implemented caching strategies achieving 40% performance boost.",
+      technologies: [
+        "MySQL",
+        "Hibernate",
+        "Redis",
+        "Query Optimization",
+        "Indexing",
+        "JPA",
+      ],
+      features: [
+        "40% Performance Boost",
+        "800ms → 480ms Response Time",
+        "Query Optimization",
+        "Strategic Indexing",
+        "Redis Caching",
+      ],
+      status: "completed",
+      featured: true,
+      image: PerformanceOptimization,
+      demo: "",
+      code: "#",
+    },
+
+    {
+      id: 11,
+      title: "REST API Suite – 25+ Endpoints",
+      category: "backend",
+      description:
+        "Comprehensive REST API suite with Swagger documentation, global error handling, and request validation.",
+      technologies: [
+        "Spring Boot",
+        "REST APIs",
+        "Swagger",
+        "Spring Validation",
+        "Jackson",
+      ],
+      features: [
+        "25+ RESTful Endpoints",
+        "Swagger Documentation",
+        "Global Exception Handling",
+        "Input Validation",
+        "Rate Limiting",
+      ],
+      status: "completed",
+      featured: true,
+      image: RestApiSuite,
+      demo: "",
+      code: "#",
+    },
+
+    {
+      id: 12,
+      title: "Security Implementation – JWT & OAuth2",
+      category: "backend",
+      description:
+        "Enterprise-grade security layer with JWT authentication, OAuth2 integration, and WebSocket real-time security.",
+      technologies: [
+        "Spring Security",
+        "JWT",
+        "OAuth2",
+        "WebSockets",
+        "Spring Boot",
+      ],
+      features: [
+        "JWT Authentication",
+        "OAuth2 Integration",
+        "WebSocket Security",
+        "Role-based Access Control",
+        "Token Refresh Strategy",
+      ],
+      status: "completed",
+      featured: true,
+      image: SecurityImplementation,
+      demo: "",
+      code: "#",
+    },
+
+    {
+      id: 13,
+      title: "Docker Containerization & K8s Deployment",
+      category: "devops",
+      description:
+        "Containerized 10+ microservices with Docker and deployed to production using Kubernetes with CI/CD pipelines.",
+      technologies: [
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "CI/CD",
+        "Docker Compose",
+      ],
+      features: [
+        "10+ Containerized Services",
+        "Multi-stage Builds",
+        "K8s Orchestration",
+        "Automated Deployment",
+        "25% Faster Deployments",
+      ],
+      status: "completed",
+      featured: true,
+      image: K8sDeployment,
+      demo: "",
+      code: "#",
+    },
+
+    {
+      id: 14,
+      title: "Async Processing & Message Queuing System",
+      category: "backend",
+      description:
+        "Redesigned architecture with async Java patterns and RabbitMQ for handling 5000+ concurrent users efficiently.",
+      technologies: [
+        "RabbitMQ",
+        "Spring Async",
+        "Java Concurrency",
+        "Spring Boot",
+      ],
+      features: [
+        "5000+ Concurrent Users",
+        "Async Processing",
+        "Message Queue Management",
+        "Real-time Messaging",
+        "Event-driven Architecture",
+      ],
+      status: "completed",
+      featured: true,
+      image: AsyncProcessing,
+      demo: "",
+      code: "#",
+    },
   ];
 
   // -------------------------------------
@@ -197,13 +369,23 @@ const ProjectsPage = () => {
     { id: "all", label: "All Projects", count: projects.length },
     {
       id: "web",
-      label: "Full Stack Web Development",
+      label: "Full Stack Web",
       count: projects.filter((p) => p.category === "web").length,
     },
     {
       id: "mobile",
       label: "Mobile Apps",
       count: projects.filter((p) => p.category === "mobile").length,
+    },
+    {
+      id: "backend",
+      label: "Backend Systems",
+      count: projects.filter((p) => p.category === "backend").length,
+    },
+    {
+      id: "devops",
+      label: "DevOps",
+      count: projects.filter((p) => p.category === "devops").length,
     },
   ];
 

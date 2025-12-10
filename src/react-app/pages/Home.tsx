@@ -11,10 +11,10 @@ const HomePage = () => {
   // Note: useEffect for scroll tracking removed - not currently needed for render
 
   const stats = [
-    { label: 'Projects Built', value: '7+', icon: Code },
-    { label: 'Tech Stack', value: '10+', icon: Database },
-    { label: 'Internship Experience', value: '6 Months', icon: Server },
-    { label: 'Java Learning', value: '3 Yr', icon: Coffee },
+    { label: 'Projects Built', value: '10+', icon: Code },
+    { label: 'Tech Stack', value: '12+', icon: Database },
+    { label: 'Professional Experience', value: '10 Mo+', icon: Server },
+    { label: 'Learning Journey', value: '3 Yr', icon: Coffee },
   ];
 
   const techHighlights = [
@@ -90,7 +90,7 @@ const HomePage = () => {
               className="text-sm text-gray-300 h-10 mb-8"
             >
               <TypewriterEffect
-                text="Java Developer | Full-Stack Engineer | Problem Solver"
+                text="Full Stack Developer | React Enthusiast | Problem Solver"
                 speed={50}
                 delay={800}
               />
@@ -103,9 +103,9 @@ const HomePage = () => {
               transition={{ delay: 0.7 }}
               className="text-sm text-gray-400 max-w-2xl mx-auto mb-12 leading-relaxed"
             >
-              Passionate developer with 3 years of Java learning and 6 months of professional 
-              experience at Proloto Technologies. Specialized in building scalable microservices, 
-              REST APIs, and full-stack solutions using Spring Boot, React, and modern technologies.
+              Passionate Java Spring Boot developer with 3 years of learning and 10 months of professional 
+              experience at Proloto Technologies. Specialized in building scalable microservices and REST APIs. 
+              Also proficient in React.js for building modern, responsive user interfaces.
             </motion.p>
 
             {/* CTA Buttons */}

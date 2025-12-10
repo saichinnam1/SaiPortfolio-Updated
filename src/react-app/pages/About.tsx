@@ -13,37 +13,37 @@ const AboutPage = () => {
   const [copiedCode, setCopiedCode] = useState<string | null>(null);
 
   const javaPhilosophyCode = `// Developer.java - My Core Philosophy
-public abstract class Developer {
+public abstract class JavaSpringBootDeveloper {
     
     private final String name = "Venkata Saikumar";
     private final int yearsLearning = 3;
-    private final int monthsInternship = 6;
+    private final int monthsProloto = 10;
     
-    public abstract void writeCleanCode();
-    public abstract void buildScalableSystems();
+    public abstract void buildMicroservices();
+    public abstract void optimizePerformance();
     
     @Override
     public String toString() {
-        return "Passionate Java Developer → " +
-               "Enterprise Solutions Architect";
+        return "Java Developer → " +
+               "Enterprise Architect";
     }
 }
 
 // VenkataSaikumar.java - Implementation
-public class VenkataSaikumar extends Developer {
+public class VenkataSaikumar extends JavaSpringBootDeveloper {
     
     @Override
-    public void writeCleanCode() {
-        System.out.println("✓ SOLID Principles");
-        System.out.println("✓ Design Patterns");
-        System.out.println("✓ Clean Architecture");
+    public void buildMicroservices() {
+        System.out.println("✓ Spring Boot 3.0");
+        System.out.println("✓ REST APIs & WebServices");
+        System.out.println("✓ Distributed Systems");
     }
     
     @Override
-    public void buildScalableSystems() {
-        System.out.println("✓ Spring Boot Microservices");
-        System.out.println("✓ REST APIs");
+    public void optimizePerformance() {
         System.out.println("✓ Database Optimization");
+        System.out.println("✓ Caching Strategies");
+        System.out.println("✓ Production Deployment");
     }
 }`;
 
@@ -58,9 +58,9 @@ public class VenkataSaikumar extends Developer {
 }`;
 
   const javaTopics = [
-    'Core Java', 'OOP Concepts', 'Collections', 'Multithreading',
-    'Exception Handling', 'Spring Boot', 'REST APIs', 'Hibernate ORM',
-    'MySQL', 'Microservices', 'Design Patterns', 'Clean Code'
+    'React', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Full-Stack',
+    'REST APIs', 'Spring Boot', 'OOP Concepts', 'Design Patterns',
+    'Performance', 'Responsive Design', 'Web Development'
   ];
 
   const copyToClipboard = (text: string, id: string) => {
@@ -83,7 +83,7 @@ public class VenkataSaikumar extends Developer {
             About <span className="text-orange-500 font-mono">.java</span>
           </h1>
           <p className="text-sm sm:text-base text-gray-400">
-            Exploring my journey from Java learner to Enterprise Developer
+            From Java learner to Full-Stack Developer — my 3-year journey
           </p>
         </motion.div>
 
@@ -105,30 +105,29 @@ public class VenkataSaikumar extends Developer {
               <div className="space-y-3 text-gray-300 leading-relaxed">
                 <p className="text-sm">
                   My story began in <span className="text-orange-400 font-semibold">2021</span> when I discovered the power of Java. 
-                  What started as curiosity about object-oriented design evolved into a passion for building enterprise-grade systems.
+                  What started as curiosity about programming evolved into a passion for building enterprise-grade solutions.
                 </p>
 
                 <div className="glass p-3 rounded-lg border border-orange-500/30 bg-orange-500/5">
                   <p className="text-xs">
-                    <span className="text-orange-400 font-mono">→ 3 Years:</span> Deep Java mastery including OOP, Collections, Multithreading, Design Patterns
+                    <span className="text-orange-400 font-mono">→ 3 Years (2021-Present):</span> Deep learning journey including Java, OOP, Design Patterns, and enterprise architecture
                   </p>
                 </div>
 
                 <div className="glass p-3 rounded-lg border border-green-500/30 bg-green-500/5">
                   <p className="text-xs">
-                    <span className="text-green-400 font-mono">→ 6 Months (2024):</span> Professional internship at <span className="font-semibold">Proloto Technologies</span> building live production systems
+                    <span className="text-green-400 font-mono">→ 10 Months (Feb 2025-Present):</span> Java Spring Boot Developer at <span className="font-semibold">Proloto Technologies</span> building production microservices
                   </p>
                 </div>
 
                 <p className="text-xs">
-                  During my internship, I worked on real-world Spring Boot microservices, optimized MySQL databases, 
-                  implemented REST APIs, and deployed containerized Java applications. I collaborated with senior developers 
-                  and contributed to production systems serving real users.
+                  At Proloto Technologies, I develop and maintain production-grade microservices, REST APIs, and enterprise applications. 
+                  Working with Spring Boot 3.0, MySQL, Docker, and implementing scalable solutions for real-world problems. 
+                  My focus is on code quality, performance optimization, and enterprise design patterns.
                 </p>
 
                 <p className="text-xs">
-                  Today, I'm focused on deepening my expertise in enterprise Java development, mastering microservices patterns, 
-                  and building full-stack solutions that solve real problems with elegance.
+                  Today, I'm dedicated to mastering Java ecosystem and building systems that are reliable, scalable, and maintainable.
                 </p>
               </div>
             </div>
@@ -193,7 +192,7 @@ public class VenkataSaikumar extends Developer {
           className="mb-12"
         >
           <h2 className="text-2xl font-bold text-white text-center mb-6">
-            Java <span className="text-orange-500">Topics Mastered</span>
+            Skills & <span className="text-orange-500">Expertise</span>
           </h2>
           
           <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-6 gap-2">
@@ -247,10 +246,10 @@ public class VenkataSaikumar extends Developer {
               },
               {
                 icon: Code2,
-                title: 'Java Developer Internship',
+                title: 'Java Spring Boot Developer',
                 org: 'Proloto Technologies',
-                year: '2024',
-                detail: '6 Months (Mar - Aug)',
+                year: '2025',
+                detail: '10 Months (Feb - Present)',
                 color: 'text-orange-500'
               }
             ].map((achievement, idx) => {
@@ -308,15 +307,15 @@ public class VenkataSaikumar extends Developer {
                   icon: '🚀'
                 },
                 {
-                  year: '2024 (Mar-Aug)',
-                  title: '$ git branch proloto && git checkout proloto',
-                  desc: 'Professional internship at Proloto Technologies building production systems',
+                  year: 'Feb 2025 - Present',
+                  title: '$ git commit -m "Proloto Technologies journey begins"',
+                  desc: 'Java Spring Boot Developer at Proloto Technologies - Building production microservices',
                   icon: '⚡'
                 },
                 {
                   year: 'Today',
-                  title: '$ git branch -a (expertise expanding)',
-                  desc: 'Continuing mastery of Java, Spring Boot, and enterprise architecture',
+                  title: '$ git log --expertise (continuous growth)',
+                  desc: 'Mastering Spring Boot 3.0, distributed systems, performance optimization, and enterprise architecture',
                   icon: '🎯'
                 }
               ].map((item, idx) => (

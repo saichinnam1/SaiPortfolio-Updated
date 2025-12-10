@@ -12,58 +12,67 @@ const ExperiencePage = () => {
   // Git log style commits representing key experiences/achievements
   const gitCommits = [
     {
-      hash: 'a7f9e2c',
-      date: 'Aug 2024',
+      hash: 'f2k7g5h',
+      date: 'Dec 2025',
       author: 'Venkata Saikumar',
-      message: 'feat: deploy production microservices with 99.9% uptime using Docker & K8s',
-      detail: 'Successfully containerized 10+ Java Spring Boot microservices and deployed to production with automated CI/CD pipelines. Reduced deployment time by 25% and enabled seamless scaling.',
-      tech: ['Docker', 'Kubernetes', 'Spring Boot', 'Jenkins', 'Maven'],
-      impact: '✅ 99.9% uptime | 25% faster deployments | Scalable architecture'
+      message: 'feat: advanced microservices architecture with Spring Boot 3.0',
+      detail: 'Enhanced existing microservices with latest Spring Boot 3.0 features, implementing advanced patterns for distributed systems and optimizing application performance across multiple services.',
+      tech: ['Spring Boot 3.0', 'Microservices', 'Java 21', 'REST APIs'],
+      impact: '✨ Latest Spring Boot | Advanced Patterns | Performance Optimized'
     },
     {
-      hash: 'b4d3f1a',
-      date: 'Jul 2024',
+      hash: 'e8j4g6h',
+      date: 'Nov 2025',
       author: 'Venkata Saikumar',
-      message: 'perf: optimize database queries achieving 40% performance boost in chatbot API',
-      detail: 'Implemented Hibernate query optimization, strategic MySQL indexing, caching layers using Redis, and Java connection pooling. Improved API response time from 800ms to 480ms.',
-      tech: ['Hibernate', 'MySQL', 'Redis', 'Spring Data JPA', 'JDBC'],
-      impact: '⚡ 40% faster queries | 800ms → 480ms response time | Scalable caching'
+      message: 'feat: implement comprehensive caching strategy with Redis',
+      detail: 'Implemented Redis caching layer across application to reduce database load, improving response times and system scalability. Configured cache invalidation strategies for data consistency.',
+      tech: ['Redis', 'Caching Strategy', 'Spring Data Redis', 'Performance'],
+      impact: '⚡ Response time optimized | Database load reduced | Scalable cache'
     },
     {
-      hash: 'c6e2b9f',
-      date: 'Jun 2024',
+      hash: 'd7i3f5h',
+      date: 'Oct 2025',
       author: 'Venkata Saikumar',
-      message: 'feat: implement JWT authentication & OAuth2 with WebSocket security layer',
-      detail: 'Designed and implemented enterprise-grade JWT-based authentication with OAuth2 integration. Added real-time WebSocket security using Spring Security and custom authentication filters.',
-      tech: ['Spring Security', 'JWT', 'OAuth2', 'WebSockets', 'Spring Boot'],
-      impact: '🔐 Enterprise security | Real-time auth | OAuth2 integration'
+      message: 'feat: refactor authentication with advanced Spring Security 6.0',
+      detail: 'Modernized authentication system using Spring Security 6.0, implementing JWT tokens, role-based access control, and OAuth2 integration for enterprise-grade security.',
+      tech: ['Spring Security 6.0', 'JWT', 'OAuth2', 'RBAC'],
+      impact: '🔐 Enterprise Security | Modern Auth | OAuth2 Integrated'
     },
     {
-      hash: 'd8h4c2e',
-      date: 'May 2024',
+      hash: 'c6h2e4h',
+      date: 'Sep 2025',
       author: 'Venkata Saikumar',
-      message: 'refactor: redesign chatbot architecture with async processing & message queues',
-      detail: 'Restructured chatbot backend using async Java patterns, Spring Boot async methods, and RabbitMQ for message queuing. Improved concurrent user handling from 100 to 5000+ concurrent connections.',
-      tech: ['RabbitMQ', 'Spring Async', 'Java Concurrency', 'Spring Boot', 'microservices'],
-      impact: '🚀 5000+ concurrent users | Async processing | Real-time messaging'
+      message: 'perf: optimize database queries and implement connection pooling',
+      detail: 'Analyzed and optimized slow database queries using JPA optimization techniques, implemented HikariCP connection pooling, and added strategic database indexing for 35% performance improvement.',
+      tech: ['MySQL', 'HikariCP', 'JPA Optimization', 'Indexing'],
+      impact: '⚡ 35% faster queries | Connection pooling | Query optimization'
     },
     {
-      hash: 'e9i5d3f',
-      date: 'Apr 2024',
+      hash: 'b5g1d3h',
+      date: 'Aug 2025',
       author: 'Venkata Saikumar',
-      message: 'feat: develop REST APIs for React frontend integration with comprehensive error handling',
-      detail: 'Built 20+ REST APIs with Spring Boot, implemented global exception handling, request validation, and comprehensive API documentation using Swagger. Enabled seamless React frontend integration.',
-      tech: ['Spring Boot', 'REST APIs', 'Swagger', 'Spring Validation', 'Jackson'],
-      impact: '🔌 20+ APIs | Complete documentation | Error handling'
+      message: 'feat: containerize applications with Docker and deploy to production',
+      detail: 'Containerized Spring Boot applications using Docker, set up multi-stage builds for optimized images, and deployed to production with Docker Compose for orchestration.',
+      tech: ['Docker', 'Docker Compose', 'CI/CD', 'Production Deployment'],
+      impact: '🐳 Containerized | Optimized images | Production ready'
+    },
+    {
+      hash: 'a4f0c2h',
+      date: 'Jul 2025',
+      author: 'Venkata Saikumar',
+      message: 'feat: develop comprehensive REST API suite with documentation',
+      detail: 'Built extensive REST API collection with Spring Boot, implemented request validation, error handling, and comprehensive Swagger documentation for frontend integration.',
+      tech: ['Spring Boot', 'REST APIs', 'Swagger', 'Spring Validation'],
+      impact: '🔌 25+ APIs | Full documentation | Error handling'
     },
     {
       hash: 'f1j6e4g',
-      date: 'Mar 2024',
+      date: 'Feb 2025',
       author: 'Venkata Saikumar',
-      message: 'init: start internship at Proloto Technologies - initialize Spring Boot project structure',
-      detail: 'Joined Proloto Technologies as Java Spring Boot Intern. Set up project structure following enterprise patterns, configured MySQL database, implemented connection pooling, and established best practices for the team.',
+      message: 'init: joined Proloto Technologies - Java Spring Boot Developer',
+      detail: 'Started as Java Spring Boot Developer at Proloto Technologies. Set up development environment, initialized project structure following enterprise patterns, and began contributing to production microservices.',
       tech: ['Spring Boot', 'MySQL', 'Maven', 'Java 17', 'Enterprise Patterns'],
-      impact: '📚 Foundation established | Best practices | Enterprise structure'
+      impact: '🚀 Production systems | Enterprise development | Continuous learning'
     }
   ];
 
@@ -104,13 +113,14 @@ const ExperiencePage = () => {
           transition={{ duration: 0.8 }}
           className="text-center mb-12"
         >
-          <h1 className="text-3xl sm:text-3xl lg:text-4xl font-bold text-white mb-2">
+          <h1 className="text-2xl sm:text-3xl lg:text-3xl font-bold text-white mb-2">
             Experience <span className="text-orange-500 font-mono">.log</span>
           </h1>
-          <p className="text-sm text-orange-400 font-mono mb-4">$ git log --all --career --begins</p>
-          <p className="text-sm text-gray-300 max-w-3xl mx-auto">
-            My journey at <span className="text-orange-500 font-bold">Proloto Technologies</span> (Mar - Aug 2024). 
-            6 months of intensive learning, building scalable Java microservices, and mastering enterprise architecture.
+          <p className="text-xs text-orange-400 font-mono mb-4">$ git log --all --career --begins</p>
+          <p className="text-xs text-gray-300 max-w-3xl mx-auto">
+            My professional journey as a <span className="text-orange-500 font-bold">Java Spring Boot Developer</span> at Proloto Technologies 
+            (Feb 2025 - Present). Building enterprise microservices, REST APIs, and scalable solutions. 
+            3 years of continuous learning with 10 months of professional experience.
           </p>
         </motion.div>
 
@@ -136,11 +146,11 @@ const ExperiencePage = () => {
                   
                   {/* Commit Header - Git Style */}
                   <div className="mb-4 pb-4 border-b border-gray-800">
-                    <div className="font-mono text-sm text-green-400 mb-2 flex items-center space-x-2">
+                    <div className="font-mono text-xs text-green-400 mb-2 flex items-center space-x-2">
                       <span className="text-orange-500">$</span>
                       <span>git show {commit.hash}</span>
                     </div>
-                    <div className="text-xs text-gray-500 space-y-1">
+                    <div className="text-[10px] text-gray-500 space-y-1">
                       <div><span className="text-gray-400">commit</span> <span className="text-green-400 font-mono">{commit.hash}7f9a8b3c2d1e5f</span></div>
                       <div><span className="text-gray-400">Author:</span> {commit.author} &lt;venkata@proloto.dev&gt;</div>
                       <div><span className="text-gray-400">Date:</span> {commit.date}</div>
@@ -149,10 +159,10 @@ const ExperiencePage = () => {
 
                   {/* Commit Message */}
                   <div className="mb-4">
-                    <p className="text-gray-300 font-mono text-sm mb-2">
+                    <p className="text-gray-300 font-mono text-xs mb-2">
                       <span className="text-orange-500">$</span> {commit.message}
                     </p>
-                    <p className="text-gray-300 text-sm leading-relaxed ml-4">
+                    <p className="text-gray-300 text-xs leading-relaxed ml-4">
                       {commit.detail}
                     </p>
                   </div>
@@ -160,7 +170,7 @@ const ExperiencePage = () => {
                   {/* Tech Stack */}
                   <div className="mb-4 flex flex-wrap gap-2">
                     {commit.tech.map((tech) => (
-                      <span key={tech} className="px-3 py-1 bg-gray-900 border border-orange-500/30 text-orange-400 rounded text-xs font-mono hover:bg-orange-500/10 transition-colors">
+                      <span key={tech} className="px-2 py-1 bg-gray-900 border border-orange-500/30 text-orange-400 rounded text-[10px] font-mono hover:bg-orange-500/10 transition-colors">
                         {tech}
                       </span>
                     ))}
@@ -168,8 +178,8 @@ const ExperiencePage = () => {
 
                   {/* Impact Metrics */}
                   <div className="pt-4 border-t border-gray-800">
-                    <p className="text-green-400 text-sm font-mono flex items-center space-x-2">
-                      <Award className="w-4 h-4" />
+                    <p className="text-green-400 text-xs font-mono flex items-center space-x-2">
+                      <Award className="w-3 h-3" />
                       <span>{commit.impact}</span>
                     </p>
                   </div>
@@ -183,34 +193,34 @@ const ExperiencePage = () => {
         <motion.section
           initial={{ opacity: 0, y: 50 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.3 }}
-          className="mb-16 glass p-6 rounded-xl border border-orange-500/30 hover:border-orange-500/60 transition-all"
+          transition={{ duration: 0.8, delay: 0.5 }}
+          className="mb-16 glass p-6 rounded-xl border border-orange-500/30 hover:border-orange-500/60 transition-all ring-1 ring-orange-500/20"
         >
           <div className="grid md:grid-cols-3 gap-6">
             <div>
               <h3 className="text-sm font-bold text-orange-500 mb-2 flex items-center space-x-2">
                 <Code2 className="w-4 h-4" />
-                <span>Company</span>
+                <span>Current Company</span>
               </h3>
               <p className="text-white text-lg font-bold mb-1">Proloto Technologies</p>
               <p className="text-gray-400 text-xs">Pvt Ltd, Hyderabad, India</p>
-              <p className="text-orange-400 font-mono text-xs mt-2">Mar 2024 → Aug 2024</p>
+              <p className="text-orange-400 font-mono text-xs mt-2">Feb 2025 → Present</p>
             </div>
 
             <div>
               <h3 className="text-sm font-bold text-orange-500 mb-2 flex items-center space-x-2">
                 <Code className="w-4 h-4" />
-                <span>Role</span>
+                <span>Current Role</span>
               </h3>
-              <p className="text-white text-lg font-bold mb-1">Java Spring Boot Intern</p>
-              <p className="text-gray-400 text-sm">Full Stack Development | Backend Specialist</p>
-              <p className="text-green-400 font-mono text-sm mt-2">6 Months | 6 Major Commits</p>
+              <p className="text-white text-lg font-bold mb-1">Java Spring Boot Developer</p>
+              <p className="text-gray-400 text-sm">Backend Specialist | Microservices</p>
+              <p className="text-green-400 font-mono text-sm mt-2">10 Months Active | Enterprise Development</p>
             </div>
 
             <div>
               <h3 className="text-sm font-bold text-orange-500 mb-2 flex items-center space-x-2">
                 <Award className="w-4 h-4" />
-                <span>Achievements</span>
+                <span>Key Achievements</span>
               </h3>
               <ul className="text-xs text-gray-300 space-y-1">
                 <li>✅ 10+ Production Microservices</li>
@@ -219,7 +229,6 @@ const ExperiencePage = () => {
                 <li>✅ Best Practices Established</li>
               </ul>
             </div>
-            {/* Developer.java removed from this page */}
           </div>
         </motion.section>
 
